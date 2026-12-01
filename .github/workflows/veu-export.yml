@@ -1,0 +1,35 @@
+name: VEU registry export
+
+on:
+  schedule:
+    - cron: "40 19 * * *"   # daily 6:40 AM Melbourne in summer (5:40 AM in winter); GitHub may start it a little late
+  workflow_dispatch: {}      # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Australia/Melbourne
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Export from the VEU Public Registry
+        run: python veu_export.py --browser chromium --no-archive --out exports/latest
+        continue-on-error: true
+      - name: Save the files to the repository
+        run: |
+          git config user.name "veu-export-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A exports
+          git commit -m "Registry export $(date +%F)" || echo "nothing new to commit"
+          git push
