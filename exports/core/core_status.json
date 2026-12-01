@@ -1,58 +1,8 @@
 {
- "pulled_at": "2026-12-01T17:14:16+11:00",
- "status": "failed",
- "rows": 0,
+ "pulled_at": "2026-12-01T17:18:50+11:00",
+ "status": "ok",
+ "rows": 63,
  "window_days": 14,
- "error": "still on the login page after signing in (wrong password, extra verification, or the page changed)",
- "page": {
-  "login_page": {
-   "url": "https://app.coremarkets.co/login",
-   "inputs": [
-    {
-     "type": "text",
-     "name": "",
-     "id": "email",
-     "ph": "Email Address"
-    },
-    {
-     "type": "password",
-     "name": "",
-     "id": "password",
-     "ph": "Password"
-    }
-   ],
-   "buttons": [
-    "Log in"
-   ],
-   "messages": [],
-   "headings": [
-    "Website"
-   ]
-  },
-  "after_submit": {
-   "url": "https://app.coremarkets.co/home",
-   "inputs": [],
-   "buttons": [
-    "Consultation Paper",
-    "DCCEEW",
-    "CER",
-    "DCCEEW",
-    "DCCEEW Progress Report",
-    "CER",
-    "CER",
-    "CER",
-    "DCCEEW",
-    "DCCEEW",
-    "ABC News"
-   ],
-   "messages": [],
-   "headings": [
-    "Live prices",
-    "Live prices",
-    "Spot prices history",
-    "Spot prices history",
-    "Spot prices history"
-   ]
-  }
- }
+ "window_from": "2026-11-17",
+ "window_to": "2026-12-02"
 }
