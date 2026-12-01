@@ -1,0 +1,7 @@
+{
+ "pulled_at": "2026-12-01T17:10:53+11:00",
+ "status": "failed",
+ "rows": 0,
+ "window_days": 14,
+ "error": "still on the login page after signing in (wrong password, extra verification, or the page changed)"
+}
