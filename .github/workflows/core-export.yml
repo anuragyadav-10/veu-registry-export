@@ -1,0 +1,53 @@
+name: CORE Markets trade pull
+
+on:
+  schedule:
+    - cron: "20 22 * * *"   # 9:20 AM Melbourne (summer) / 8:20 AM (winter)
+    - cron: "20 1 * * *"    # 12:20 PM / 11:20 AM
+    - cron: "20 5 * * *"    # 4:20 PM / 3:20 PM
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: save-to-repo
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Australia/Melbourne
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Pull VEEC trades from CORE Markets
+        run: python core_export.py /tmp/core
+        continue-on-error: true
+        env:
+          CORE_EMAIL: ${{ secrets.CORE_EMAIL }}
+          CORE_PASSWORD: ${{ secrets.CORE_PASSWORD }}
+      - name: Encrypt and save (trade rows are never stored readable)
+        env:
+          CORE_DATA_KEY: ${{ secrets.CORE_DATA_KEY }}
+        run: |
+          mkdir -p exports/core
+          cp /tmp/core/core_status.json exports/core/
+          if [ -s /tmp/core/raw_pull.txt ]; then
+            openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in /tmp/core/raw_pull.txt -out exports/core/raw_pull.enc -pass env:CORE_DATA_KEY
+          fi
+          rm -f /tmp/core/raw_pull.txt
+          git config user.name "veu-export-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A exports/core
+          git commit -m "CORE pull $(date '+%F %H:%M')" || echo "nothing new to commit"
+          git pull --rebase
+          git push
