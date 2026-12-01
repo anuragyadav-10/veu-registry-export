@@ -46,9 +46,28 @@ def first_visible(page, selectors, timeout=15):
     return None
 
 
+DIAG = {}
+
+PAGE_INFO = """() => ({
+  url: location.href.split('?')[0],
+  inputs: [...document.querySelectorAll('input')].filter(i => i.offsetParent).map(i => ({type: i.type, name: i.name, id: i.id, ph: i.placeholder})),
+  buttons: [...document.querySelectorAll('button, [role=button], a.ant-btn')].filter(b => b.offsetParent).map(b => b.textContent.trim().slice(0, 40)).filter(Boolean).slice(0, 15),
+  messages: [...document.querySelectorAll('[role=alert], .ant-message, .ant-alert, .ant-form-item-explain, .error, [class*=error i]')].map(e => e.textContent.trim().slice(0, 120)).filter(Boolean).slice(0, 5),
+  headings: [...document.querySelectorAll('h1, h2, h3')].map(h => h.textContent.trim().slice(0, 80)).filter(Boolean).slice(0, 5)
+})"""
+
+
+def note(page, tag):
+    try:
+        DIAG[tag] = page.evaluate(PAGE_INFO)
+    except Exception as e:
+        DIAG[tag] = str(e)[:100]
+
+
 def login(page, email, password):
     page.goto(LOGIN, wait_until="domcontentloaded", timeout=90_000)
     time.sleep(3)
+    note(page, "login_page")
     if "/login" not in page.url and "signin" not in page.url.lower():
         return True
     user = first_visible(page, ["input[type='email']", "input[autocomplete='username']", "input[name*='email' i]",
@@ -75,6 +94,7 @@ def login(page, email, password):
         time.sleep(1)
         if "/login" not in page.url and "signin" not in page.url.lower():
             return True
+    note(page, "after_submit")
     raise RuntimeError("still on the login page after signing in (wrong password, extra verification, or the page changed)")
 
 
@@ -111,7 +131,12 @@ def main():
         status.update(status="ok" if rows else "empty", rows=len(rows), window_from=frm, window_to=to)
     except Exception as e:
         status["error"] = str(e)[:300]
-    (out / "core_status.json").write_text(json.dumps(status, indent=1))
+        status["page"] = DIAG
+    text = json.dumps(status, indent=1)
+    text = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", text)      # never publish an email address
+    if password:
+        text = text.replace(password, "[hidden]")
+    (out / "core_status.json").write_text(text)
     print("CORE pull:", status["status"], status["rows"], "rows", status.get("error", ""))
     sys.exit(0 if status["status"] in ("ok", "empty") else 1)
 
