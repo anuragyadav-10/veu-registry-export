@@ -2,9 +2,10 @@ name: CORE Markets trade pull
 
 on:
   schedule:
-    - cron: "20 22 * * *"   # 9:20 AM Melbourne (summer) / 8:20 AM (winter)
-    - cron: "20 1 * * *"    # 12:20 PM / 11:20 AM
-    - cron: "20 5 * * *"    # 4:20 PM / 3:20 PM
+    # Hourly on weekdays at :30 past, 9:30 AM to 5:30 PM Melbourne in summer (8:30 AM to 4:30 PM in winter).
+    # GitHub cron is UTC: Monday 9:30 AM Melbourne is Sunday 22:30 UTC.
+    - cron: "30 22-23 * * 0-4"   # 9:30 and 10:30 AM, Mon-Fri Melbourne
+    - cron: "30 0-6 * * 1-5"     # 11:30 AM to 5:30 PM, Mon-Fri Melbourne
   workflow_dispatch: {}
 
 permissions:
