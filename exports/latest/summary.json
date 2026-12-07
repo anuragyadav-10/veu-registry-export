@@ -1,10 +1,10 @@
 {
- "started": "2026-12-07T07:25:52",
+ "started": "2026-12-08T07:44:09",
  "files": {
   "veecs.xlsx": {
-   "rows": 8224,
+   "rows": 8211,
    "total": [
-    35769856
+    35792555
    ],
    "footer": "No filters applied"
   },
@@ -44,7 +44,7 @@
    "footer": "Applied filters: Creation Date is on or after 1/01/2021 and is before 1/01/2022"
   },
   "veecs_2022.xlsx": {
-   "rows": 636,
+   "rows": 638,
    "total": [
     8063133
    ],
@@ -58,45 +58,45 @@
    "footer": "Applied filters: Creation Date is on or after 1/01/2023 and is before 1/01/2024"
   },
   "veecs_2024.xlsx": {
-   "rows": 1985,
+   "rows": 1990,
    "total": [
     4911538
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2024 and is before 1/01/2025"
   },
   "veecs_2025.xlsx": {
-   "rows": 3055,
+   "rows": 3035,
    "total": [
     7519640
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "veecs_2026.xlsx": {
-   "rows": 4506,
+   "rows": 4517,
    "total": [
-    5509969
+    5532668
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027"
   },
   "veecs_m_2026_11.xlsx": {
-   "rows": 628,
+   "rows": 635,
    "total": [
     427822
    ],
    "footer": "Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026"
   },
   "veecs_m_2026_12.xlsx": {
-   "rows": 227,
+   "rows": 283,
    "total": [
-    115793
+    138492
    ],
    "footer": "Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027"
   },
   "activities.xlsx": {
-   "rows": 13672,
+   "rows": 13673,
    "total": [
-    37829933.970000006,
-    3059618
+    37852929.970000006,
+    3060599
    ],
    "footer": "No filters applied"
   },
@@ -159,32 +159,32 @@
   "activities_2025.xlsx": {
    "rows": 5629,
    "total": [
-    5987487.809999999,
-    175033
+    5987592.809999999,
+    175035
    ],
    "footer": "Applied filters: Activity Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "activities_2026.xlsx": {
-   "rows": 4313,
+   "rows": 4315,
    "total": [
-    4387078.16,
-    121659
+    4409969.16,
+    122638
    ],
    "footer": "Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027"
   },
   "aps.xlsx": {
-   "rows": 246,
+   "rows": 247,
    "total": null,
    "footer": "No filters applied"
   }
  },
  "errors": [],
- "last_refreshed": "7/12/2026 4:57:29 AM",
- "available": 6602805,
- "pending": 608139,
- "total": 35769856,
- "registry_date": "2026-12-07",
- "data_date": "2026-12-06",
+ "last_refreshed": "8/12/2026 5:07:37 AM",
+ "available": 6625801,
+ "pending": 598540,
+ "total": 35792555,
+ "registry_date": "2026-12-08",
+ "data_date": "2026-12-07",
  "status": "ok",
- "finished": "2026-12-07T07:34:03"
+ "finished": "2026-12-08T07:52:15"
 }
