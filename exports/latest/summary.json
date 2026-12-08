@@ -1,10 +1,10 @@
 {
- "started": "2026-12-08T07:44:09",
+ "started": "2026-12-09T07:29:01",
  "files": {
   "veecs.xlsx": {
-   "rows": 8211,
+   "rows": 8216,
    "total": [
-    35792555
+    35809215
    ],
    "footer": "No filters applied"
   },
@@ -65,38 +65,38 @@
    "footer": "Applied filters: Creation Date is on or after 1/01/2024 and is before 1/01/2025"
   },
   "veecs_2025.xlsx": {
-   "rows": 3035,
+   "rows": 3033,
    "total": [
     7519640
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "veecs_2026.xlsx": {
-   "rows": 4517,
+   "rows": 4531,
    "total": [
-    5532668
+    5549328
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027"
   },
   "veecs_m_2026_11.xlsx": {
-   "rows": 635,
+   "rows": 643,
    "total": [
     427822
    ],
    "footer": "Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026"
   },
   "veecs_m_2026_12.xlsx": {
-   "rows": 283,
+   "rows": 307,
    "total": [
-    138492
+    155152
    ],
    "footer": "Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027"
   },
   "activities.xlsx": {
    "rows": 13673,
    "total": [
-    37852929.970000006,
-    3060599
+    37875621.970000006,
+    3061382
    ],
    "footer": "No filters applied"
   },
@@ -167,8 +167,8 @@
   "activities_2026.xlsx": {
    "rows": 4315,
    "total": [
-    4409969.16,
-    122638
+    4432661.16,
+    123421
    ],
    "footer": "Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027"
   },
@@ -179,12 +179,12 @@
   }
  },
  "errors": [],
- "last_refreshed": "8/12/2026 5:07:37 AM",
- "available": 6625801,
- "pending": 598540,
- "total": 35792555,
- "registry_date": "2026-12-08",
- "data_date": "2026-12-07",
+ "last_refreshed": "9/12/2026 5:12:58 AM",
+ "available": 6648493,
+ "pending": 592272,
+ "total": 35809215,
+ "registry_date": "2026-12-09",
+ "data_date": "2026-12-08",
  "status": "ok",
- "finished": "2026-12-08T07:52:15"
+ "finished": "2026-12-09T07:37:16"
 }
