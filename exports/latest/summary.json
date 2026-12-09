@@ -1,10 +1,10 @@
 {
- "started": "2026-12-09T07:29:01",
+ "started": "2026-12-10T07:45:45",
  "files": {
   "veecs.xlsx": {
-   "rows": 8216,
+   "rows": 8221,
    "total": [
-    35809215
+    35834127
    ],
    "footer": "No filters applied"
   },
@@ -72,31 +72,31 @@
    "footer": "Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "veecs_2026.xlsx": {
-   "rows": 4531,
+   "rows": 4535,
    "total": [
-    5549328
+    5574240
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027"
   },
   "veecs_m_2026_11.xlsx": {
-   "rows": 643,
+   "rows": 654,
    "total": [
     427822
    ],
    "footer": "Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026"
   },
   "veecs_m_2026_12.xlsx": {
-   "rows": 307,
+   "rows": 326,
    "total": [
-    155152
+    180064
    ],
    "footer": "Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027"
   },
   "activities.xlsx": {
-   "rows": 13673,
+   "rows": 13683,
    "total": [
-    37875621.970000006,
-    3061382
+    37883228.970000006,
+    3061594
    ],
    "footer": "No filters applied"
   },
@@ -165,10 +165,10 @@
    "footer": "Applied filters: Activity Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "activities_2026.xlsx": {
-   "rows": 4315,
+   "rows": 4331,
    "total": [
-    4432661.16,
-    123421
+    4440268.16,
+    123633
    ],
    "footer": "Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027"
   },
@@ -179,12 +179,12 @@
   }
  },
  "errors": [],
- "last_refreshed": "9/12/2026 5:12:58 AM",
- "available": 6648493,
- "pending": 592272,
- "total": 35809215,
- "registry_date": "2026-12-09",
- "data_date": "2026-12-08",
+ "last_refreshed": "10/12/2026 5:27:10 AM",
+ "available": 6656100,
+ "pending": 609147,
+ "total": 35834127,
+ "registry_date": "2026-12-10",
+ "data_date": "2026-12-09",
  "status": "ok",
- "finished": "2026-12-09T07:37:16"
+ "finished": "2026-12-10T07:53:57"
 }

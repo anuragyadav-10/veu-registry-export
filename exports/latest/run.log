@@ -1,36 +1,36 @@
-07:29:01 opening registry
-07:29:13 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
-07:29:16 summary: {'last_refreshed': '9/12/2026 5:12:58 AM', 'available': 6648493, 'pending': 592272, 'total': 35809215}
-07:29:24   veecs.xlsx: 8216 rows, total=[35809215], footer='No filters applied' -> OK
-07:29:47   veecs_2017.xlsx: 9 rows, total=[377], footer='Applied filters: Creation Date is on or after 1/01/2017 and is before 1/01/2018' -> OK
-07:30:06   veecs_2018.xlsx: 10 rows, total=[938], footer='Applied filters: Creation Date is on or after 1/01/2018 and is before 1/01/2019' -> OK
-07:30:24   veecs_2019.xlsx: 35 rows, total=[28127], footer='Applied filters: Creation Date is on or after 1/01/2019 and is before 1/01/2020' -> OK
-07:30:43   veecs_2020.xlsx: 144 rows, total=[318886], footer='Applied filters: Creation Date is on or after 1/01/2020 and is before 1/01/2021' -> OK
-07:31:01   veecs_2021.xlsx: 431 rows, total=[4118540], footer='Applied filters: Creation Date is on or after 1/01/2021 and is before 1/01/2022' -> OK
-07:31:19   veecs_2022.xlsx: 638 rows, total=[8063133], footer='Applied filters: Creation Date is on or after 1/01/2022 and is before 1/01/2023' -> OK
-07:31:37   veecs_2023.xlsx: 1039 rows, total=[5298708], footer='Applied filters: Creation Date is on or after 1/01/2023 and is before 1/01/2024' -> OK
-07:31:56   veecs_2024.xlsx: 1990 rows, total=[4911538], footer='Applied filters: Creation Date is on or after 1/01/2024 and is before 1/01/2025' -> OK
-07:32:14   veecs_2025.xlsx: 3033 rows, total=[7519640], footer='Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026' -> OK
-07:32:33   veecs_2026.xlsx: 4531 rows, total=[5549328], footer='Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027' -> OK
-07:32:39 opening registry
-07:32:46 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
-07:33:12   veecs_m_2026_11.xlsx: 643 rows, total=[427822], footer='Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026' -> OK
-07:33:30   veecs_m_2026_12.xlsx: 307 rows, total=[155152], footer='Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027' -> OK
-07:33:36 opening registry
-07:33:41 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
-07:33:44 tab: Activities
-07:33:57   activities.xlsx: 13673 rows, total=[37875621.970000006, 3061382], footer='No filters applied' -> OK
-07:34:23   activities_2018.xlsx: 546 rows, total=[90828, 4670], footer='Applied filters: Activity Date is on or after 1/01/2018 and is before 1/01/2019' -> OK
-07:34:41   activities_2019.xlsx: 3694 rows, total=[4030464, 274989], footer='Applied filters: Activity Date is on or after 1/01/2019 and is before 1/01/2020' -> OK
-07:34:59   activities_2020.xlsx: 4944 rows, total=[3832807, 170633], footer='Applied filters: Activity Date is on or after 1/01/2020 and is before 1/01/2021' -> OK
-07:35:18   activities_2021.xlsx: 7229 rows, total=[5723748, 441930], footer='Applied filters: Activity Date is on or after 1/01/2021 and is before 1/01/2022' -> OK
-07:35:37   activities_2022.xlsx: 7393 rows, total=[6551303, 655638], footer='Applied filters: Activity Date is on or after 1/01/2022 and is before 1/01/2023' -> OK
-07:35:56   activities_2023.xlsx: 6749 rows, total=[3490471, 728341], footer='Applied filters: Activity Date is on or after 1/01/2023 and is before 1/01/2024' -> OK
-07:36:14   activities_2024.xlsx: 5503 rows, total=[3735747, 486725], footer='Applied filters: Activity Date is on or after 1/01/2024 and is before 1/01/2025' -> OK
-07:36:33   activities_2025.xlsx: 5629 rows, total=[5987592.809999999, 175035], footer='Applied filters: Activity Date is on or after 1/01/2025 and is before 1/01/2026' -> OK
-07:36:51   activities_2026.xlsx: 4315 rows, total=[4432661.16, 123421], footer='Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027' -> OK
-07:36:57 opening registry
-07:37:03 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
-07:37:06 tab: Accredited Persons
-07:37:16   aps.xlsx: 247 rows, total=None, footer='No filters applied' -> OK
-07:37:16 STATUS: ok []
+07:45:45 opening registry
+07:45:57 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
+07:46:00 summary: {'last_refreshed': '10/12/2026 5:27:10 AM', 'available': 6656100, 'pending': 609147, 'total': 35834127}
+07:46:08   veecs.xlsx: 8221 rows, total=[35834127], footer='No filters applied' -> OK
+07:46:31   veecs_2017.xlsx: 9 rows, total=[377], footer='Applied filters: Creation Date is on or after 1/01/2017 and is before 1/01/2018' -> OK
+07:46:49   veecs_2018.xlsx: 10 rows, total=[938], footer='Applied filters: Creation Date is on or after 1/01/2018 and is before 1/01/2019' -> OK
+07:47:07   veecs_2019.xlsx: 35 rows, total=[28127], footer='Applied filters: Creation Date is on or after 1/01/2019 and is before 1/01/2020' -> OK
+07:47:25   veecs_2020.xlsx: 144 rows, total=[318886], footer='Applied filters: Creation Date is on or after 1/01/2020 and is before 1/01/2021' -> OK
+07:47:43   veecs_2021.xlsx: 431 rows, total=[4118540], footer='Applied filters: Creation Date is on or after 1/01/2021 and is before 1/01/2022' -> OK
+07:48:02   veecs_2022.xlsx: 638 rows, total=[8063133], footer='Applied filters: Creation Date is on or after 1/01/2022 and is before 1/01/2023' -> OK
+07:48:20   veecs_2023.xlsx: 1039 rows, total=[5298708], footer='Applied filters: Creation Date is on or after 1/01/2023 and is before 1/01/2024' -> OK
+07:48:38   veecs_2024.xlsx: 1990 rows, total=[4911538], footer='Applied filters: Creation Date is on or after 1/01/2024 and is before 1/01/2025' -> OK
+07:48:56   veecs_2025.xlsx: 3033 rows, total=[7519640], footer='Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026' -> OK
+07:49:15   veecs_2026.xlsx: 4535 rows, total=[5574240], footer='Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027' -> OK
+07:49:21 opening registry
+07:49:28 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
+07:49:54   veecs_m_2026_11.xlsx: 654 rows, total=[427822], footer='Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026' -> OK
+07:50:12   veecs_m_2026_12.xlsx: 326 rows, total=[180064], footer='Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027' -> OK
+07:50:18 opening registry
+07:50:23 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
+07:50:26 tab: Activities
+07:50:39   activities.xlsx: 13683 rows, total=[37883228.970000006, 3061594], footer='No filters applied' -> OK
+07:51:04   activities_2018.xlsx: 546 rows, total=[90828, 4670], footer='Applied filters: Activity Date is on or after 1/01/2018 and is before 1/01/2019' -> OK
+07:51:23   activities_2019.xlsx: 3694 rows, total=[4030464, 274989], footer='Applied filters: Activity Date is on or after 1/01/2019 and is before 1/01/2020' -> OK
+07:51:41   activities_2020.xlsx: 4944 rows, total=[3832807, 170633], footer='Applied filters: Activity Date is on or after 1/01/2020 and is before 1/01/2021' -> OK
+07:52:00   activities_2021.xlsx: 7229 rows, total=[5723748, 441930], footer='Applied filters: Activity Date is on or after 1/01/2021 and is before 1/01/2022' -> OK
+07:52:19   activities_2022.xlsx: 7393 rows, total=[6551303, 655638], footer='Applied filters: Activity Date is on or after 1/01/2022 and is before 1/01/2023' -> OK
+07:52:38   activities_2023.xlsx: 6749 rows, total=[3490471, 728341], footer='Applied filters: Activity Date is on or after 1/01/2023 and is before 1/01/2024' -> OK
+07:52:56   activities_2024.xlsx: 5503 rows, total=[3735747, 486725], footer='Applied filters: Activity Date is on or after 1/01/2024 and is before 1/01/2025' -> OK
+07:53:15   activities_2025.xlsx: 5629 rows, total=[5987592.809999999, 175035], footer='Applied filters: Activity Date is on or after 1/01/2025 and is before 1/01/2026' -> OK
+07:53:33   activities_2026.xlsx: 4331 rows, total=[4440268.16, 123633], footer='Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027' -> OK
+07:53:39 opening registry
+07:53:44 report frame: https://app.powerbi.com/reportEmbed?reportId=d4705c2a-63c9-43fc-9530-4ba99dfde58
+07:53:47 tab: Accredited Persons
+07:53:57   aps.xlsx: 247 rows, total=None, footer='No filters applied' -> OK
+07:53:57 STATUS: ok []
