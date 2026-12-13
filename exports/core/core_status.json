@@ -1,8 +1,8 @@
 {
- "pulled_at": "2026-12-11T19:25:53+11:00",
+ "pulled_at": "2026-12-14T10:27:02+11:00",
  "status": "ok",
- "rows": 81,
+ "rows": 84,
  "window_days": 14,
- "window_from": "2026-11-27",
- "window_to": "2026-12-12"
+ "window_from": "2026-11-30",
+ "window_to": "2026-12-15"
 }
