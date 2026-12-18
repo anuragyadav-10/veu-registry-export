@@ -1,10 +1,10 @@
 {
- "started": "2026-12-18T10:02:38",
+ "started": "2026-12-19T10:02:27",
  "files": {
   "veecs.xlsx": {
-   "rows": 8224,
+   "rows": 8395,
    "total": [
-    35999441
+    36044116
    ],
    "footer": "No filters applied"
   },
@@ -58,45 +58,45 @@
    "footer": "Applied filters: Creation Date is on or after 1/01/2023 and is before 1/01/2024"
   },
   "veecs_2024.xlsx": {
-   "rows": 1990,
+   "rows": 1999,
    "total": [
     4911538
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2024 and is before 1/01/2025"
   },
   "veecs_2025.xlsx": {
-   "rows": 3271,
+   "rows": 3289,
    "total": [
     7519640
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "veecs_2026.xlsx": {
-   "rows": 4436,
+   "rows": 4535,
    "total": [
-    5739554
+    5784229
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027"
   },
   "veecs_m_2026_11.xlsx": {
-   "rows": 861,
+   "rows": 864,
    "total": [
     427822
    ],
    "footer": "Applied filters: Creation Date is on or after 1/11/2026 and is before 1/12/2026"
   },
   "veecs_m_2026_12.xlsx": {
-   "rows": 484,
+   "rows": 550,
    "total": [
-    345378
+    390053
    ],
    "footer": "Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027"
   },
   "activities.xlsx": {
-   "rows": 13695,
+   "rows": 13698,
    "total": [
-    38055599.970000006,
-    3066614
+    38093775.970000006,
+    3067724
    ],
    "footer": "No filters applied"
   },
@@ -165,10 +165,10 @@
    "footer": "Applied filters: Activity Date is on or after 1/01/2025 and is before 1/01/2026"
   },
   "activities_2026.xlsx": {
-   "rows": 4378,
+   "rows": 4385,
    "total": [
-    4612197.16,
-    128651
+    4650373.16,
+    129761
    ],
    "footer": "Applied filters: Activity Date is on or after 1/01/2026 and is before 1/01/2027"
   },
@@ -179,12 +179,12 @@
   }
  },
  "errors": [],
- "last_refreshed": "18/12/2026 8:19:17 AM",
- "available": 6826080,
- "pending": 596235,
- "total": 35999441,
- "registry_date": "2026-12-18",
- "data_date": "2026-12-17",
+ "last_refreshed": "19/12/2026 6:21:22 AM",
+ "available": 6864256,
+ "pending": 601343,
+ "total": 36044116,
+ "registry_date": "2026-12-19",
+ "data_date": "2026-12-18",
  "status": "ok",
- "finished": "2026-12-18T10:10:54"
+ "finished": "2026-12-19T10:14:16"
 }
