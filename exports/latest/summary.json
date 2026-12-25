@@ -1,10 +1,10 @@
 {
- "started": "2026-12-25T10:44:53",
+ "started": "2026-12-26T10:32:57",
  "files": {
   "veecs.xlsx": {
    "rows": 8281,
    "total": [
-    36119879
+    36120285
    ],
    "footer": "No filters applied"
   },
@@ -74,7 +74,7 @@
   "veecs_2026.xlsx": {
    "rows": 4450,
    "total": [
-    5859992
+    5860398
    ],
    "footer": "Applied filters: Creation Date is on or after 1/01/2026 and is before 1/01/2027"
   },
@@ -88,7 +88,7 @@
   "veecs_m_2026_12.xlsx": {
    "rows": 630,
    "total": [
-    465816
+    466222
    ],
    "footer": "Applied filters: Creation Date is on or after 1/12/2026 and is before 1/01/2027"
   },
@@ -179,12 +179,12 @@
   }
  },
  "errors": [],
- "last_refreshed": "25/12/2026 6:14:37 AM",
+ "last_refreshed": "26/12/2026 6:15:31 AM",
  "available": 6972878,
- "pending": 565216,
- "total": 36119879,
- "registry_date": "2026-12-25",
- "data_date": "2026-12-24",
+ "pending": 565622,
+ "total": 36120285,
+ "registry_date": "2026-12-26",
+ "data_date": "2026-12-25",
  "status": "ok",
- "finished": "2026-12-25T10:52:55"
+ "finished": "2026-12-26T10:41:07"
 }
